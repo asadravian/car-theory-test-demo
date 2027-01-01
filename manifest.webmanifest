@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "UK theory test in English and Urdu",
+  "short_name": "Theory Test",
+  "description": "Practise for the UK car theory test in simple English and Urdu.",
+  "lang": "en-GB",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b5fa8",
+  "theme_color": "#0b5fa8",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

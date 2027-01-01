@@ -25,6 +25,7 @@ The site teaches the driving rules and the exam English together, then slowly ta
 - 10 animated hazard perception clips with scoring and a slow replay
 - Timed mock test: 50 questions in 57 minutes, with flags and video questions
 - Tap a word for its Urdu meaning, or listen to the question in English
+- Installs on Android and iPhone as a web app and works offline
 - Flashcards with spaced repetition, key numbers and a test day checklist
 
 ## How it is built
@@ -37,6 +38,7 @@ Plain HTML, CSS and JavaScript. There is no framework, build step, account or tr
 | `q.js` | Questions in English and Urdu |
 | `learn.js` | Lessons, exam words, road signs and links |
 | `hazard.js` | Hazard clips and scoring |
+| `sw.js`, `manifest.webmanifest` | Offline use and installing as an app |
 
 To run it on your computer, download the files and open `index.html`.
 
