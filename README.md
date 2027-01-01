@@ -18,6 +18,7 @@ The site teaches the driving rules and the exam English together, then slowly ta
 
 ## Features
 
+- A guided path of 11 steps, from first visit to test day, that fills in as you study
 - Lessons for all 14 theory test topics
 - 98 exam words with Urdu meanings and a quiz
 - 66 road signs, road markings and traffic lights, drawn in code
