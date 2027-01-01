@@ -42,7 +42,7 @@ Plain HTML, CSS and JavaScript. There is no framework, build step, account or tr
 
 To run it on your computer, download the files and open `index.html`.
 
-The project was designed by Muhammad Asadullah and built with the help of AI.
+The project was designed by [Muhammad Asadullah](https://github.com/asadravian) and built with the help of AI.
 
 ## Please note
 
